@@ -496,7 +496,19 @@ function buildSubtitles(svg, dialogs) {
 
 // ---------- persediaan ----------
 let renderers = [];
+// Garis masa: frame video sebenar -> frame storyboard. Segmen dialog diregangkan
+// supaya suara muat (lihat scripts/audio.py); tanpa timeline.json ia 1:1.
+let timeline = { total_frames: TOTAL, story: [0, TOTAL / FPS], out: [0, TOTAL / FPS] };
+function storyFrame(F) {
+  const t = F / FPS, { story, out } = timeline;
+  let i = 1;
+  while (i < out.length - 1 && t > out[i]) i++;
+  const k = (t - out[i - 1]) / (out[i] - out[i - 1]);
+  return clamp((story[i - 1] + k * (story[i] - story[i - 1])) * FPS, 0, TOTAL - 1);
+}
 async function setup() {
+  timeline = await fetch('timeline.json').then(r => (r.ok ? r.json() : timeline)).catch(() => timeline);
+  window.totalFrames = timeline.total_frames;
   const stage = document.getElementById('stage');
   const [story, ...svgs] = await Promise.all([
     fetch('../footage/storyboard.json').then(r => r.json()),
@@ -591,7 +603,7 @@ async function setup() {
   }];
 }
 
-window.renderFrame = f => { for (const r of renderers) r(clamp(f, 0, TOTAL - 1)); };
+window.renderFrame = F => { const f = storyFrame(F); for (const r of renderers) r(f); };
 window.ready = setup().then(() => { window.renderFrame(0); return true; });
 
 // ---------- pratonton masa nyata (tanpa ?render) ----------
@@ -599,14 +611,14 @@ if (!new URLSearchParams(location.search).has('render')) {
   window.ready.then(() => {
     const stage = document.getElementById('stage'), hud = document.getElementById('hud');
     const seek = document.getElementById('seek'), fr = document.getElementById('fr');
-    hud.hidden = false;
+    hud.hidden = false; seek.max = timeline.total_frames - 1;
     const fit = () => { stage.style.transform = `scale(${Math.min(innerWidth / 1080, innerHeight / 1920)})`; };
     addEventListener('resize', fit); fit();
     let playing = true, f = +(new URLSearchParams(location.search).get('f') || 0), last = performance.now();
     document.getElementById('play').onclick = () => { playing = !playing; last = performance.now(); };
     seek.oninput = () => { f = +seek.value; playing = false; };
     const loop = now => {
-      if (playing) { f = (f + (now - last) / 1000 * FPS) % TOTAL; }
+      if (playing) { f = (f + (now - last) / 1000 * FPS) % timeline.total_frames; }
       last = now;
       window.renderFrame(Math.floor(f)); seek.value = Math.floor(f); fr.textContent = Math.floor(f);
       requestAnimationFrame(loop);

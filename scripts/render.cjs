@@ -13,7 +13,7 @@ const { spawn, spawnSync } = require('child_process');
 const ROOT = path.resolve(__dirname, '..');
 const OUT = path.join(ROOT, 'out');
 const FRAMES = path.join(OUT, 'frames');
-const TOTAL = 1350, FPS = 30;
+const FPS = 30;
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.json': 'application/json', '.woff2': 'font/woff2', '.png': 'image/png' };
 
 function serve(port = 0) {
@@ -35,11 +35,18 @@ async function main() {
     console.log('Pratonton: http://localhost:4173/src/');
     return;
   }
+  const stillArg = args.indexOf('--still');
+  const stills = stillArg >= 0 ? args[stillArg + 1].split(',').map(Number) : null;
+  // Audio dahulu: ia juga menulis src/timeline.json yang menentukan panjang video.
+  const audio = path.join(OUT, 'audio.wav');
+  let hasAudio = false;
+  if (!stills) {
+    const a = spawnSync('python3', [path.join(__dirname, 'audio.py'), audio], { stdio: 'inherit' });
+    hasAudio = a.status === 0 && fs.existsSync(audio);
+  }
   const { chromium } = require('playwright');
   const server = await serve();
   const url = `http://127.0.0.1:${server.address().port}/src/index.html?render`;
-  const stillArg = args.indexOf('--still');
-  const stills = stillArg >= 0 ? args[stillArg + 1].split(',').map(Number) : null;
   const workers = stills ? 1 : Math.max(1, Math.min(4, require('os').cpus().length));
 
   const browser = await chromium.launch();
@@ -64,10 +71,11 @@ async function main() {
 
   fs.rmSync(FRAMES, { recursive: true, force: true });
   fs.mkdirSync(FRAMES, { recursive: true });
-  let next = 0, done = 0;
+  let next = 0, done = 0, TOTAL = Infinity;
   const t0 = Date.now();
   await Promise.all(Array.from({ length: workers }, async () => {
     const page = await open();
+    TOTAL = await page.evaluate(() => window.totalFrames);
     for (;;) {
       const f = next++;
       if (f >= TOTAL) break;
@@ -78,9 +86,6 @@ async function main() {
   }));
   await browser.close(); server.close();
 
-  const audio = path.join(OUT, 'audio.wav');
-  const a = spawnSync('python3', [path.join(__dirname, 'audio.py'), audio], { stdio: 'inherit' });
-  const hasAudio = a.status === 0 && fs.existsSync(audio);
   const mp4 = path.join(OUT, 'rajah-fasa-air-co2.mp4');
   const ff = ['-y', '-framerate', String(FPS), '-i', path.join(FRAMES, '%05d.png')];
   if (hasAudio) ff.push('-i', audio);

@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
-"""Sintesis runut bunyi: muzik ceria 105 BPM (ukulele + glockenspiel + synth lembut) dan kesan bunyi.
+"""Runut bunyi: suara Amir & Sofia + muzik ceria ~105 BPM + kesan bunyi.
 
-Muzik diperlahankan -12 dB semasa dialog (ikut storyboard.json) supaya suara latar
-boleh ditambah kemudian tanpa adunan semula.
+Suara (audio/suara/NN-watak.mp3, satu fail bagi setiap dialog dan watak) lebih panjang
+daripada slot dialog dalam storyboard, jadi skrip ini mengira garis masa baharu: setiap
+segmen dialog diregangkan secukupnya untuk memuatkan suaranya. Garis masa ditulis ke
+src/timeline.json dan dibaca oleh enjin animasi supaya gambar, sarikata dan mulut watak
+kekal segerak. Muzik diperlahankan -12 dB semasa watak bercakap.
 
     python3 scripts/audio.py out/audio.wav
 """
 import json
+import subprocess
 import sys
 import wave
 from pathlib import Path
@@ -14,13 +18,26 @@ from pathlib import Path
 import numpy as np
 
 SR = 44100
-DUR = 45.0
+STORY_DUR = 45.0
 FPS = 30
-BPM = 105
-BEAT = 60 / BPM
-BAR = 4 * BEAT
-N = int(SR * DUR)
+ROOT = Path(__file__).resolve().parent.parent
+VOICE_DIR = ROOT / 'audio' / 'suara'
+VOICE_TEMPO = 1.1      # suara dipercepat sedikit; selebihnya video yang diregangkan
+VOICE_GAP = 0.3        # jeda selepas setiap baris
 rng = np.random.default_rng(7)
+
+# Ditetapkan dalam main() selepas garis masa dikira.
+DUR = STORY_DUR
+N = int(SR * DUR)
+BEAT = 60 / 105
+BAR = 4 * BEAT
+S_PTS = [0.0, STORY_DUR]   # masa storyboard
+O_PTS = [0.0, STORY_DUR]   # masa video sebenar
+
+
+def to_out(t):
+    """Masa storyboard (saat) -> masa video sebenar (saat)."""
+    return float(np.interp(t, S_PTS, O_PTS))
 
 
 def hz(m):
@@ -91,9 +108,6 @@ CHORDS = {  # (suara ukulele, triad pad, bass, nada melodi)
     'Dm': ([69, 62, 65, 69], [50, 53, 57], 38, [74, 77, 81]),
     'E':  ([68, 64, 68, 71], [40, 52, 56], 40, [76, 80, 83]),
 }
-# Bar 11-13 (scene CO₂, ~25-32 s) bertukar minor supaya terasa sedikit misteri.
-PROG = ['C', 'G', 'Am', 'F', 'C', 'G', 'Am', 'F', 'C', 'G', 'Am',
-        'Am', 'Dm', 'E', 'C', 'G', 'Am', 'F', 'G', 'C']
 STRUM = [(0, 1, 1.0), (2, 1, 0.8), (3, -1, 0.6), (5, -1, 0.6), (6, 1, 0.85), (7, -1, 0.55)]  # (not 1/8, arah, kuat)
 MELODY = [
     [(0, 0), (2, 1), (4, 2), (6, 1)],
@@ -103,14 +117,32 @@ MELODY = [
 ]
 
 
+def progression():
+    """Kord setiap bar: C-G-Am-F berulang; minor (sedikit misteri) semasa scene CO2."""
+    n = int(round((DUR - 1.6) / BAR)) + 1
+    m0, m1 = to_out(26.0), to_out(33.0)
+    prog, k, q = [], 0, 0
+    for b in range(n):
+        t0 = b * BAR
+        if b == n - 1:
+            prog.append(('C', False))
+        elif b == n - 2:
+            prog.append(('G', False))
+        elif m0 - BAR * 0.4 <= t0 < m1 - BAR * 0.6:
+            prog.append((['Am', 'Dm', 'E'][q % 3], True)); q += 1
+        else:
+            prog.append((['C', 'G', 'Am', 'F'][k % 4], False)); k += 1
+    return prog
+
+
 def music():
     m = np.zeros(N)
     e8 = BEAT / 2
-    for b, name in enumerate(PROG):
+    prog = progression()
+    for b, (name, mystery) in enumerate(prog):
         t0 = b * BAR
         uke, triad, root, mel = CHORDS[name]
-        last = b == len(PROG) - 1
-        mystery = 11 <= b <= 13
+        last = b == len(prog) - 1
         if last:
             for j, n in enumerate(uke):
                 add(m, t0 + j * 0.03, pluck(n, 1.5), 0.3)
@@ -127,7 +159,6 @@ def music():
             for beat in (0, 2):
                 add(m, t0 + beat * BEAT, bass(root), 0.42)
             add(m, t0 + 3.5 * BEAT, bass(root + 7, 0.3), 0.25)
-            # Penggoncang lembut pada setiap not 1/8.
             for step in range(8):
                 sh = highpass(noise(0.05), 5000) * np.exp(-tt(0.05) * 70)
                 add(m, t0 + step * e8, sh, 0.035 if step % 2 else 0.05)
@@ -137,15 +168,51 @@ def music():
     return m
 
 
-def duck_envelope(dialogs):
+def duck_envelope(spans):
     env = np.ones(N)
     low = 10 ** (-12 / 20)
     ramp = int(0.15 * SR)
-    for d in dialogs:
-        a, b = int(d['mula'] * SR), int(d['tamat'] * SR)
-        env[max(0, a):min(N, b)] = low
+    for a, b in spans:
+        env[max(0, int(a * SR)):min(N, int(b * SR))] = low
     k = np.hanning(2 * ramp)
     return np.convolve(np.pad(env, ramp, mode='edge'), k / k.sum(), mode='same')[ramp:-ramp]
+
+
+# ---------- suara ----------
+def load_voice(path):
+    """Nyahkod mp3, buang senyap di hujung, laraskan tempo; pulangkan sampel mono."""
+    af = ('silenceremove=start_periods=1:start_threshold=-45dB,areverse,'
+          'silenceremove=start_periods=1:start_threshold=-45dB,areverse,'
+          f'atempo={VOICE_TEMPO}')
+    raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', str(path), '-af', af,
+                          '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], check=True, capture_output=True).stdout
+    x = np.frombuffer(raw, dtype='<f4').astype(np.float64)
+    return x * (0.9 / max(1e-6, np.max(np.abs(x))))
+
+
+def load_voices(dialogs):
+    """Senarai (bagi setiap dialog) klip suara; kosong jika fail tiada."""
+    out = []
+    for i, d in enumerate(dialogs, 1):
+        clips = []
+        for who in ('amir', 'sofia'):
+            f = VOICE_DIR / f'{i:02d}-{who}.mp3'
+            if who.capitalize() in d['watak'] and f.exists():
+                clips.append(load_voice(f))
+        out.append(clips)
+    return out
+
+
+def build_timeline(dialogs, voices):
+    """Regangkan setiap segmen dialog supaya suaranya muat."""
+    global S_PTS, O_PTS
+    starts = [d['mula'] for d in dialogs]
+    S_PTS = [0.0] + starts + [STORY_DUR]
+    O_PTS = [0.0, starts[0]]
+    for i, clips in enumerate(voices):
+        seg = S_PTS[i + 2] - S_PTS[i + 1]
+        need = max((len(c) / SR for c in clips), default=0) + VOICE_GAP
+        O_PTS.append(O_PTS[-1] + max(seg, need))
 
 
 # ---------- kesan bunyi ----------
@@ -207,7 +274,7 @@ def sfx_sparkle():
 
 def effects():
     s = np.zeros(N)
-    fr = lambda f: f / FPS
+    fr = lambda f: to_out(f / FPS)
     for f, pitch in ((40, 420), (55, 520), (70, 640)):
         add(s, fr(f), sfx_pop(pitch, pitch * 2.2), 0.5)
     add(s, fr(110), sfx_whoosh(0.6), 0.35)                       # wipe bulat
@@ -226,8 +293,8 @@ def effects():
     add(s, fr(780), sfx_pencil(1.0), 0.10)
     add(s, fr(868), sfx_ting(86), 0.3)
     add(s, fr(900), sfx_pencil(1.0), 0.07)
-    add(s, fr(1000), sfx_whoosh(1.8), 0.16)                      # anak panah pemejalwapan
-    add(s, fr(1000), sfx_hiss(6.4), 0.045)                       # desis kabus ais kering
+    add(s, fr(1000), sfx_whoosh(fr(1060) - fr(1000)), 0.16)                      # anak panah pemejalwapan
+    add(s, fr(1000), sfx_hiss(fr(1190) - fr(1000)), 0.045)                       # desis kabus ais kering
     add(s, fr(1096), sfx_ting(91), 0.3)
     add(s, fr(1180), sfx_whoosh(1.2), 0.4)                       # wipe kabus putih
     add(s, fr(1280), sfx_sparkle(), 0.3)                         # penutup (ganti sorakan)
@@ -235,10 +302,35 @@ def effects():
 
 
 def main():
+    global DUR, N, BEAT, BAR
     out = Path(sys.argv[1] if len(sys.argv) > 1 else 'out/audio.wav')
-    story = json.loads((Path(__file__).resolve().parent.parent / 'footage' / 'storyboard.json').read_text())
+    story = json.loads((ROOT / 'footage' / 'storyboard.json').read_text())
     dialogs = [d for sc in story['scene'] for d in sc['dialog']]
-    mix = music() * duck_envelope(dialogs) + effects()
+    voices = load_voices(dialogs)
+    build_timeline(dialogs, voices)
+
+    frames = int(round(O_PTS[-1] * FPS))
+    DUR = frames / FPS
+    O_PTS[-1] = DUR
+    N = int(SR * DUR)
+    bars = int(round((DUR - 1.6) / (4 * 60 / 105)))        # bilangan bar penuh sebelum kord akhir
+    BAR = (DUR - 1.6) / bars
+    BEAT = BAR / 4
+    (ROOT / 'src' / 'timeline.json').write_text(json.dumps(
+        {'fps': FPS, 'total_frames': frames, 'story': S_PTS, 'out': [round(o, 4) for o in O_PTS]}, indent=1) + '\n')
+
+    voice_bus, spans = np.zeros(N), []
+    for d, clips in zip(dialogs, voices):
+        t0 = to_out(d['mula'])
+        for c in clips:
+            add(voice_bus, t0, c, 0.85 if len(clips) == 1 else 0.65)
+            spans.append((t0, t0 + len(c) / SR))
+    if not spans:  # tiada fail suara: kekalkan ruang untuk suara ikut storyboard
+        spans = [(d['mula'], d['tamat']) for d in dialogs]
+
+    mus = music()
+    mus *= 0.5 / np.max(np.abs(mus))
+    mix = mus * duck_envelope(spans) + effects() * 0.8 + voice_bus
     fade = int(0.5 * SR)
     mix[-fade:] *= np.linspace(1, 0, fade)
     mix[: int(0.02 * SR)] *= np.linspace(0, 1, int(0.02 * SR))
@@ -250,7 +342,7 @@ def main():
         w.setsampwidth(2)
         w.setframerate(SR)
         w.writeframes(pcm.tobytes())
-    print(f'Audio: {out} ({DUR:.0f}s)')
+    print(f'Audio: {out} ({DUR:.2f}s, {frames} frame, {60 / BEAT:.1f} BPM, {sum(1 for v in voices if v)} dialog bersuara)')
 
 
 if __name__ == '__main__':
