@@ -1,0 +1,49 @@
+00:00  Introduction: Chapter 1 Reaction Kinetics
+00:13  Learning Outcomes
+01:19  Introduction
+01:58  Subtopic 1.1: Description of Reaction Rate
+02:09  Reaction Rate
+02:37  Rate Of A Reactant And A Product
+03:22  Concentration Against Time
+03:46  EXAMPLE 1.1 – Identify reactants and products
+04:17  EXAMPLE 1.2 – Rate for each reactant and product
+05:04  PRACTICE 1.1
+05:21  Subtopic 1.2: Differential Rate Equation
+05:30  Differential Rate Equation
+06:10  Writing The Differential Rate Equation
+06:34  EXAMPLE 1.3 – Write the differential rate equation
+07:08  EXAMPLE 1.4 – Using the differential rate equation
+08:07  EXAMPLE 1.4 – Answer (b) and (c)
+09:03  PRACTICE 1.2
+09:23  Subtopic 1.3: The Rate Law, the Order of a Reaction, and Half-Life
+09:30  Rate Law
+10:25  Order Of Reaction
+10:58  EXAMPLE 1.5 – Finding the order from experimental data
+11:44  EXAMPLE 1.5 – Answer (a): order with respect to B
+12:44  EXAMPLE 1.5 – Answer (a), (b) and (c)
+13:49  EXAMPLE 1.6 – Calculating the rate constant, k
+15:09  Unit Of Rate Constant, k
+16:00  PRACTICE 1.3
+16:16  Integrated Rate Equation
+16:53  Integrated Rate Laws For Each Order
+18:01  Half-Life
+18:39  Summary Of Zero, First And Second Order (Table 1.1)
+19:38  Summary Of Zero, First And Second Order (Table 1.1)
+20:40  Concentration Against Time (Table 1.1)
+21:28  EXAMPLE 1.7 – Zero order: half-life and concentration
+22:28  EXAMPLE 1.7 – Answer
+23:40  EXAMPLE 1.8 – First order: half-life and time
+25:13  PRACTICE 1.4
+25:27  Subtopic 1.4: Theory of Collisions
+25:40  Collision Theory
+26:09  Effective Collision
+26:38  Effective And Ineffective Collisions
+27:32  Activation Energy
+28:10  Transition State Theory
+28:55  Energy Profile Diagram
+29:43  Exothermic vs Endothermic  (Table 1.2)
+30:36  EXAMPLE 1.9 – Activation energy of the reverse reaction
+31:11  EXAMPLE 1.9 – Answer
+31:48  PRACTICE 1.5
+32:01  Summary
+32:50  End

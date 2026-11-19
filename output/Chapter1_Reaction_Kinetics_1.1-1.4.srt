@@ -1,0 +1,1776 @@
+1
+00:00:00,750 --> 00:00:05,036
+Welcome to Chapter One of Chemistry Two: Reaction Kinetics.
+
+2
+00:00:05,106 --> 00:00:08,604
+In this video, we will go through the first four subtopics of the
+
+3
+00:00:08,624 --> 00:00:12,457
+chapter, step by step, following your module.
+
+4
+00:00:13,907 --> 00:00:17,759
+By the end of this video, you should be able to do the following.
+
+5
+00:00:18,509 --> 00:00:22,352
+For subtopic one point one, Description of Reaction Rate:
+
+6
+00:00:22,372 --> 00:00:25,850
+define the rate of reaction, and determine the reaction rate
+
+7
+00:00:25,870 --> 00:00:28,677
+for each of the reactants and products.
+
+8
+00:00:29,427 --> 00:00:33,270
+For subtopic one point two, Differential Rate Equation:
+
+9
+00:00:33,290 --> 00:00:37,140
+write the differential rate equation, and determine the reaction rate
+
+10
+00:00:37,160 --> 00:00:40,419
+using the differential rate equation of a reaction.
+
+11
+00:00:41,169 --> 00:00:45,162
+For subtopic one point three: write the rate law according to the reaction
+
+12
+00:00:45,182 --> 00:00:49,896
+order; define the rate law, reaction order and half-life;
+
+13
+00:00:49,916 --> 00:00:54,470
+write the integrated rate equations for zero, first and second order
+
+14
+00:00:54,490 --> 00:00:59,486
+reactions; and perform calculations using them for a single reactant.
+
+15
+00:01:00,236 --> 00:01:05,034
+And for subtopic one point four, Theory of Collisions: describe effective
+
+16
+00:01:05,054 --> 00:01:09,701
+collisions based on the collision theory, define activation energy,
+
+17
+00:01:09,721 --> 00:01:14,010
+determine the activation energy for both the forward and reverse reactions
+
+18
+00:01:14,030 --> 00:01:19,528
+using an energy profile diagram, and explain the transition state theory.
+
+19
+00:01:20,578 --> 00:01:22,582
+Let's begin with an introduction.
+
+20
+00:01:22,652 --> 00:01:26,686
+Reaction kinetics is the study of the rates of chemical reactions,
+
+21
+00:01:26,706 --> 00:01:30,729
+the factors that influence these rates, and the reaction mechanisms
+
+22
+00:01:30,749 --> 00:01:32,990
+through which reactions proceed.
+
+23
+00:01:33,740 --> 00:01:38,092
+Reaction kinetics plays a vital role in industrial applications.
+
+24
+00:01:38,842 --> 00:01:41,580
+It provides insights into the duration of reactions,
+
+25
+00:01:41,600 --> 00:01:44,838
+in other words, how long a reaction takes,
+
+26
+00:01:45,588 --> 00:01:49,484
+strategies for producing products in a cost-effective manner,
+
+27
+00:01:50,234 --> 00:01:52,705
+methods for controlling reactions,
+
+28
+00:01:53,455 --> 00:01:57,926
+and approaches to achieving maximum yield under optimal conditions.
+
+29
+00:01:58,976 --> 00:02:02,692
+Subtopic one point one: Description of Reaction Rate.
+
+30
+00:02:02,762 --> 00:02:06,306
+Here, we define the rate of a reaction, and learn how to write
+
+31
+00:02:06,326 --> 00:02:09,354
+the rate for each reactant and each product.
+
+32
+00:02:10,404 --> 00:02:13,669
+Reaction rate is defined as the change in the concentration
+
+33
+00:02:13,689 --> 00:02:16,520
+of a reactant or a product over time.
+
+34
+00:02:17,270 --> 00:02:20,499
+Since it is a change in concentration per unit time,
+
+35
+00:02:20,519 --> 00:02:26,267
+the unit of rate is mol L⁻¹ s⁻¹, which is also written as M s⁻¹.
+
+36
+00:02:27,017 --> 00:02:32,253
+Consider a simple reaction, where reactant A is converted into product B.
+
+37
+00:02:32,323 --> 00:02:36,716
+As the reaction proceeds, A is used up, while B is formed.
+
+38
+00:02:37,766 --> 00:02:43,954
+For reactant A, the rate is written as: rate equals negative d[A] over dt.
+
+39
+00:02:44,704 --> 00:02:50,972
+Here, d[A] is the change in concentration of A, and dt is the period of time.
+
+40
+00:02:51,722 --> 00:02:55,418
+The change, d[A], is negative, because the concentration
+
+41
+00:02:55,438 --> 00:02:58,228
+of reactant A decreases with time.
+
+42
+00:02:58,298 --> 00:03:00,909
+That is why we put a negative sign in front,
+
+43
+00:03:00,929 --> 00:03:03,763
+so that the rate itself is a positive value.
+
+44
+00:03:04,513 --> 00:03:10,041
+For product B, the rate is: rate equals positive d[B] over dt.
+
+45
+00:03:10,791 --> 00:03:16,157
+d[B] is the change in concentration of B, over the period of time, dt.
+
+46
+00:03:16,907 --> 00:03:19,753
+This change is positive, because the concentration
+
+47
+00:03:19,773 --> 00:03:22,326
+of product B increases with time.
+
+48
+00:03:23,376 --> 00:03:27,573
+Figure one point one shows how the concentrations change over time.
+
+49
+00:03:28,323 --> 00:03:30,461
+The red curve is the reactant.
+
+50
+00:03:30,531 --> 00:03:33,911
+It falls, because the reactant decreases over time,
+
+51
+00:03:33,931 --> 00:03:36,741
+so the change for the reactant is negative.
+
+52
+00:03:37,491 --> 00:03:39,479
+The blue curve is the product.
+
+53
+00:03:39,549 --> 00:03:43,096
+It rises, because the product increases over time,
+
+54
+00:03:43,116 --> 00:03:45,727
+so the change for the product is positive.
+
+55
+00:03:46,777 --> 00:03:48,609
+Example one point one.
+
+56
+00:03:48,679 --> 00:03:53,145
+Determine the reactant and product for the following chemical equation.
+
+57
+00:03:53,895 --> 00:03:58,796
+Ammonia, NH₃, reacts with oxygen, O₂,
+
+58
+00:03:58,816 --> 00:04:03,762
+to give nitrogen monoxide, NO, and water, H₂O.
+
+59
+00:04:04,512 --> 00:04:06,974
+Reactants are written on the left of the arrow,
+
+60
+00:04:06,994 --> 00:04:10,608
+so the reactants are NH₃ and O₂.
+
+61
+00:04:11,358 --> 00:04:13,625
+Products are written on the right of the arrow,
+
+62
+00:04:13,645 --> 00:04:16,770
+so the products are NO and H₂O.
+
+63
+00:04:17,820 --> 00:04:19,637
+Example one point two.
+
+64
+00:04:19,707 --> 00:04:23,013
+Determine the reaction rate for each of the reactant and product
+
+65
+00:04:23,033 --> 00:04:27,495
+for the decomposition of calcium carbonate, CaCO₃,
+
+66
+00:04:27,515 --> 00:04:33,368
+into calcium oxide, CaO, and carbon dioxide, CO₂.
+
+67
+00:04:34,118 --> 00:04:37,018
+The only reactant is calcium carbonate.
+
+68
+00:04:37,088 --> 00:04:41,315
+Its concentration decreases, so its rate has a negative sign:
+
+69
+00:04:41,335 --> 00:04:45,560
+rate equals negative d[CaCO₃] over dt.
+
+70
+00:04:46,310 --> 00:04:47,813
+There are two products.
+
+71
+00:04:47,883 --> 00:04:53,939
+For calcium oxide: rate equals positive d[CaO] over dt.
+
+72
+00:04:54,689 --> 00:05:00,991
+And for carbon dioxide: rate equals positive d[CO₂] over dt. Both
+
+73
+00:05:01,011 --> 00:05:04,447
+products are formed, so both have a positive sign.
+
+74
+00:05:05,497 --> 00:05:06,948
+Now it's your turn.
+
+75
+00:05:07,018 --> 00:05:08,794
+Practice one point one.
+
+76
+00:05:08,864 --> 00:05:12,485
+Determine the reactant, the product, and the rate of reaction of
+
+77
+00:05:12,505 --> 00:05:15,786
+each substance for the following five reactions.
+
+78
+00:05:15,856 --> 00:05:18,979
+Pause the video and try them before moving on.
+
+79
+00:05:22,529 --> 00:05:26,286
+Subtopic one point two: the Differential Rate Equation,
+
+80
+00:05:26,306 --> 00:05:29,908
+which is also called the instantaneous rate equation.
+
+81
+00:05:30,958 --> 00:05:34,596
+A differential rate equation describes the relationship between the
+
+82
+00:05:34,616 --> 00:05:38,413
+rate at which reactants are consumed and the rate at which products
+
+83
+00:05:38,433 --> 00:05:41,109
+are formed during a chemical reaction.
+
+84
+00:05:41,859 --> 00:05:44,430
+Consider the general reaction: little a,
+
+85
+00:05:44,450 --> 00:05:51,173
+A, plus little b, B, gives little c, C, plus little d, D.
+
+86
+00:05:51,923 --> 00:05:56,545
+The differential rate equation is: rate equals negative one over a,
+
+87
+00:05:56,565 --> 00:06:02,675
+d[A] by dt, which equals negative one over b, d[B] by dt, which equals
+
+88
+00:06:02,695 --> 00:06:10,622
+positive one over c, d[C] by dt, which also equals positive one over d, d[D] by dt.
+
+89
+00:06:11,672 --> 00:06:16,376
+Here, a, b, c and d are the stoichiometric coefficients
+
+90
+00:06:16,396 --> 00:06:18,314
+from the balanced equation.
+
+91
+00:06:18,384 --> 00:06:21,893
+Each rate of change is divided by its own coefficient,
+
+92
+00:06:21,913 --> 00:06:26,861
+so that the reaction has one single rate, whichever substance we measure.
+
+93
+00:06:26,931 --> 00:06:30,233
+Reactants take a negative sign because they are consumed,
+
+94
+00:06:30,253 --> 00:06:33,969
+and products take a positive sign because they are formed.
+
+95
+00:06:35,019 --> 00:06:36,961
+Example one point three.
+
+96
+00:06:37,031 --> 00:06:40,173
+Write the differential rate equation for the following chemical
+
+97
+00:06:40,193 --> 00:06:45,463
+reaction: two Mg plus O₂ gives two MgO.
+
+98
+00:06:46,213 --> 00:06:48,473
+First, read the coefficients.
+
+99
+00:06:48,543 --> 00:06:51,131
+Magnesium has a coefficient of two,
+
+100
+00:06:51,151 --> 00:06:55,043
+oxygen has one, and magnesium oxide has two.
+
+101
+00:06:55,793 --> 00:07:02,136
+So, rate equals negative one half d[Mg] by dt, equals negative one over one
+
+102
+00:07:02,156 --> 00:07:07,882
+d[O₂] by dt, equals positive one half d[MgO] by dt.
+
+103
+00:07:08,932 --> 00:07:10,735
+Example one point four.
+
+104
+00:07:10,805 --> 00:07:16,792
+Nitrogen dioxide gas decomposes to nitrogen monoxide gas and oxygen gas,
+
+105
+00:07:16,812 --> 00:07:22,488
+according to the balanced equation: two NO₂ gives two NO plus O₂.
+
+106
+00:07:23,238 --> 00:07:29,421
+Part a: write the differential rate equation for the dissociation of NO₂ gas.
+
+107
+00:07:29,491 --> 00:07:37,965
+Part b: if the rate of disappearance of NO₂ is 1.0 × 10⁻³ M s⁻¹,
+
+108
+00:07:37,985 --> 00:07:43,008
+calculate the rate of formation of NO gas under the same conditions.
+
+109
+00:07:43,078 --> 00:07:46,858
+Part c: explain the relationship between the rate of disappearance of
+
+110
+00:07:46,878 --> 00:07:50,409
+reactants and the rate of formation of products.
+
+111
+00:07:51,159 --> 00:07:55,387
+For part a, the coefficients are two, two and one.
+
+112
+00:07:55,457 --> 00:08:01,583
+So: rate equals negative one half d[NO₂] by dt, equals positive one half
+
+113
+00:08:01,603 --> 00:08:07,020
+d[NO] by dt, equals positive one over one d[O₂] by dt.
+
+114
+00:08:08,070 --> 00:08:18,326
+For part b, we are given that negative d[NO₂] by dt equals 1.0 × 10⁻³ M s⁻¹.
+
+115
+00:08:19,076 --> 00:08:22,191
+Substitute this into the differential rate equation,
+
+116
+00:08:22,211 --> 00:08:25,716
+using only the terms for NO₂ and NO.
+
+117
+00:08:26,466 --> 00:08:33,104
+One half of 1.0 × 10⁻³ equals one half of d[NO] by dt.
+
+118
+00:08:33,854 --> 00:08:42,439
+The halves cancel, so the rate of formation of NO is 1.0 × 10⁻³ M s⁻¹.
+
+119
+00:08:43,189 --> 00:08:48,616
+For part c: one half of the rate of disappearance of NO₂ is equal to one half
+
+120
+00:08:48,636 --> 00:08:53,191
+of the rate of formation of NO, and is equal to one times the rate of
+
+121
+00:08:53,211 --> 00:08:59,311
+formation of O₂. In other words, NO₂ disappears at the same rate that NO
+
+122
+00:08:59,331 --> 00:09:03,287
+forms, and twice as fast as O₂ forms.
+
+123
+00:09:04,337 --> 00:09:06,065
+Practice one point two.
+
+124
+00:09:06,135 --> 00:09:09,636
+Here are three questions using the differential rate equation.
+
+125
+00:09:09,706 --> 00:09:14,658
+In each one, use the coefficients of the balanced equation to link the rate of
+
+126
+00:09:14,678 --> 00:09:18,863
+disappearance of the reactant to the rate of formation of the product.
+
+127
+00:09:18,933 --> 00:09:21,069
+Pause the video and try them.
+
+128
+00:09:24,619 --> 00:09:27,604
+Subtopic one point three: the Rate Law,
+
+129
+00:09:27,624 --> 00:09:30,399
+the Order of a Reaction, and Half-Life.
+
+130
+00:09:31,449 --> 00:09:35,483
+The rate law, or rate equation, shows an equation that relates the
+
+131
+00:09:35,503 --> 00:09:39,778
+rate of reaction to the rate constant, k, and the concentration of
+
+132
+00:09:39,798 --> 00:09:42,598
+the reactants raised to certain powers.
+
+133
+00:09:43,348 --> 00:09:48,091
+For the reaction, a A plus b B gives c C plus d D,
+
+134
+00:09:48,111 --> 00:09:53,211
+the rate law is written as: rate equals k, times the concentration of
+
+135
+00:09:53,231 --> 00:09:58,061
+A to the power m, times the concentration of B to the power n.
+
+136
+00:09:58,811 --> 00:10:03,609
+Here, k is the rate constant, m is the order of reaction with respect to
+
+137
+00:10:03,629 --> 00:10:09,224
+reactant A, and n is the order of reaction with respect to reactant B.
+
+138
+00:10:09,974 --> 00:10:11,497
+Two important tips.
+
+139
+00:10:11,567 --> 00:10:17,205
+The order of reaction, m and n, can only be determined experimentally.
+
+140
+00:10:17,275 --> 00:10:21,378
+They are not simply taken from the coefficients of the balanced equation.
+
+141
+00:10:21,448 --> 00:10:24,953
+And the overall order of reaction is m plus n.
+
+142
+00:10:26,003 --> 00:10:29,731
+The order of reaction is defined as the power to which the reactant's
+
+143
+00:10:29,751 --> 00:10:32,697
+concentration is raised in the rate law.
+
+144
+00:10:33,447 --> 00:10:37,187
+In the rate law, rate equals k times A to the m,
+
+145
+00:10:37,207 --> 00:10:41,908
+times B to the n, the power m is the order with respect to A,
+
+146
+00:10:41,928 --> 00:10:45,369
+and the power n is the order with respect to B.
+
+147
+00:10:46,119 --> 00:10:49,064
+Adding them gives the overall order of the reaction.
+
+148
+00:10:49,134 --> 00:10:54,439
+For example, if m is one and n is two, the overall order is three.
+
+149
+00:10:54,509 --> 00:10:57,874
+Let's see how to find these orders from experimental data.
+
+150
+00:10:58,924 --> 00:11:00,879
+Example one point five.
+
+151
+00:11:00,949 --> 00:11:04,585
+Consider the reaction, A plus B gives product.
+
+152
+00:11:04,655 --> 00:11:09,337
+Three experiments were done, and the initial rate was measured each time.
+
+153
+00:11:10,087 --> 00:11:17,688
+In experiment one, A and B are both 0.3 moles per litre, and the rate is 0.6.
+
+154
+00:11:17,758 --> 00:11:24,881
+In experiment two, A is 0.3, B is 0.6, and the rate is 2.4.
+
+155
+00:11:24,951 --> 00:11:32,671
+In experiment three, A is 0.6, B is 0.3, and the rate is 1.2.
+
+156
+00:11:33,421 --> 00:11:38,065
+Determine: a, the order of reaction with respect to each reactant;
+
+157
+00:11:38,085 --> 00:11:43,902
+b, the rate law for this reaction; and c, the overall order of reaction.
+
+158
+00:11:44,952 --> 00:11:50,168
+The rate equation is: rate equals k, A to the m, B to the n.
+
+159
+00:11:50,238 --> 00:11:54,151
+To find n, choose the experiments where the concentration
+
+160
+00:11:54,171 --> 00:11:55,941
+of A remains constant.
+
+161
+00:11:56,011 --> 00:11:58,479
+That is experiments one and two.
+
+162
+00:11:59,229 --> 00:12:02,798
+Substitute the values from experiments one and two.
+
+163
+00:12:02,868 --> 00:12:11,523
+Equation one: 0.6 equals k, times 0.3 to the m, times 0.3 to the n.
+
+164
+00:12:11,593 --> 00:12:19,885
+Equation two: 2.4 equals k, times 0.3 to the m, times 0.6 to the n.
+
+165
+00:12:20,635 --> 00:12:23,296
+Divide equation two by equation one.
+
+166
+00:12:23,366 --> 00:12:26,047
+The k and the 0.3 to the m cancel out, leaving:
+
+167
+00:12:26,067 --> 00:12:34,777
+2.4 over 0.6 equals 0.6 over 0.3, all to the power n.
+
+168
+00:12:35,527 --> 00:12:40,245
+So four equals two to the power n, which gives n equals two.
+
+169
+00:12:40,315 --> 00:12:44,197
+Therefore, the reaction is second order with respect to B.
+
+170
+00:12:45,247 --> 00:12:48,867
+To find m, choose the experiments where the concentration
+
+171
+00:12:48,887 --> 00:12:50,673
+of B remains constant.
+
+172
+00:12:50,743 --> 00:12:53,374
+That is experiments one and three.
+
+173
+00:12:54,124 --> 00:13:01,992
+Equation one: 0.6 equals k, 0.3 to the m, 0.3 to the n.
+
+174
+00:13:02,062 --> 00:13:09,826
+Equation three: 1.2 equals k, 0.6 to the m, 0.3 to the n.
+
+175
+00:13:10,576 --> 00:13:12,029
+Divide equation three by equation one:
+
+176
+00:13:12,049 --> 00:13:20,478
+1.2 over 0.6 equals 0.6 over 0.3, to the power m.
+
+177
+00:13:20,548 --> 00:13:24,928
+So two equals two to the power m, and m equals one.
+
+178
+00:13:24,998 --> 00:13:28,377
+The reaction is first order with respect to A.
+
+179
+00:13:29,127 --> 00:13:34,163
+Part b: putting m equals one and n equals two into the rate equation,
+
+180
+00:13:34,183 --> 00:13:39,976
+the rate law is: rate equals k, times A, times B squared.
+
+181
+00:13:40,726 --> 00:13:46,742
+Part c: the overall order of reaction is one plus two, which equals three.
+
+182
+00:13:46,812 --> 00:13:49,418
+This is a third order reaction overall.
+
+183
+00:13:50,468 --> 00:13:52,471
+Example one point six.
+
+184
+00:13:52,541 --> 00:13:56,628
+The gas-phase decomposition of phosphorus pentachloride,
+
+185
+00:13:56,648 --> 00:14:00,028
+PCl₅, is a first order reaction.
+
+186
+00:14:00,098 --> 00:14:04,183
+It decomposes into PCl₃ and chlorine gas.
+
+187
+00:14:04,933 --> 00:14:07,469
+Part a: write the rate equation.
+
+188
+00:14:07,539 --> 00:14:15,119
+Part b: if the concentration of PCl₅ is 1.5 × 10⁻³ M and the rate of
+
+189
+00:14:15,139 --> 00:14:22,471
+decomposition is 3.75 × 10⁻⁶ M s⁻¹, calculate k.
+
+190
+00:14:23,221 --> 00:14:27,502
+Part a: since it is first order, the rate equation is:
+
+191
+00:14:27,522 --> 00:14:32,938
+rate equals k times the concentration of PCl₅, to the power one.
+
+192
+00:14:33,688 --> 00:14:43,932
+Part b: the rate is negative d[PCl₅] by dt, which equals 3.75 × 10⁻⁶ M s⁻¹.
+
+193
+00:14:43,952 --> 00:14:48,605
+Notice the negative sign: the rate cannot be a negative value.
+
+194
+00:14:49,355 --> 00:14:53,796
+Rearrange the rate law: k equals rate divided by the concentration
+
+195
+00:14:53,816 --> 00:15:03,600
+of PCl₅. That is 3.75 × 10⁻⁶ divided by 1.50 × 10⁻³,
+
+196
+00:15:03,620 --> 00:15:09,643
+which gives k equals 2.50 × 10⁻³ s⁻¹.
+
+197
+00:15:10,693 --> 00:15:14,993
+The unit of the rate constant, k, depends on the order of the reaction.
+
+198
+00:15:15,063 --> 00:15:18,367
+Since the rate always has the unit M s⁻¹,
+
+199
+00:15:18,387 --> 00:15:21,845
+we can work out the unit of k by rearranging the rate law.
+
+200
+00:15:22,595 --> 00:15:26,324
+For a zero order reaction, rate equals k times A to the
+
+201
+00:15:26,344 --> 00:15:29,736
+power zero, so rate simply equals k.
+
+202
+00:15:29,806 --> 00:15:34,060
+The unit of k is the same as the rate: M s⁻¹.
+
+203
+00:15:34,810 --> 00:15:38,753
+For a first order reaction, rate equals k times A.
+
+204
+00:15:38,823 --> 00:15:45,686
+So k equals rate over A, and the unit is M s⁻¹ divided by M, which is s⁻¹.
+
+205
+00:15:46,436 --> 00:15:50,771
+For a second order reaction, rate equals k times A squared.
+
+206
+00:15:50,841 --> 00:15:55,645
+So k equals rate over A squared, and the unit is M s⁻¹
+
+207
+00:15:55,665 --> 00:15:59,907
+divided by M², which is M⁻¹ s⁻¹.
+
+208
+00:16:00,957 --> 00:16:02,814
+Practice one point three.
+
+209
+00:16:02,884 --> 00:16:06,981
+For each reaction, write the rate equation using the given order,
+
+210
+00:16:07,001 --> 00:16:11,343
+then calculate the rate constant, k, and give its unit.
+
+211
+00:16:11,413 --> 00:16:13,819
+Pause the video and try all four.
+
+212
+00:16:17,369 --> 00:16:19,927
+Next, the integrated rate equation.
+
+213
+00:16:19,997 --> 00:16:23,852
+It is the mathematical relationship that expresses the concentration of
+
+214
+00:16:23,872 --> 00:16:29,026
+reactants, or products, as a function of time for a chemical reaction.
+
+215
+00:16:29,776 --> 00:16:32,804
+The integrated rate equation is obtained by integrating
+
+216
+00:16:32,824 --> 00:16:34,581
+the differential rate law.
+
+217
+00:16:34,651 --> 00:16:38,355
+It shows how the concentration of a substance changes over time,
+
+218
+00:16:38,375 --> 00:16:41,307
+and its form depends on the order of the reaction.
+
+219
+00:16:42,057 --> 00:16:46,430
+So, while the rate law tells us the rate at a given concentration,
+
+220
+00:16:46,450 --> 00:16:51,464
+the integrated rate equation tells us the concentration at a given time.
+
+221
+00:16:51,534 --> 00:16:53,071
+Let's look at each order.
+
+222
+00:16:54,121 --> 00:17:00,579
+For a zero order reaction, rate equals k, so negative d[A] by dt equals k.
+
+223
+00:17:00,649 --> 00:17:04,328
+Integrating from time zero to time t gives the integrated rate
+
+224
+00:17:04,348 --> 00:17:08,544
+law for a zero order reaction: the initial concentration,
+
+225
+00:17:08,564 --> 00:17:13,469
+[A]₀, minus the concentration A, equals k t.
+
+226
+00:17:14,219 --> 00:17:18,162
+For a first order reaction, rate equals k times A.
+
+227
+00:17:18,232 --> 00:17:21,787
+Separating and integrating gives: natural log of A,
+
+228
+00:17:21,807 --> 00:17:26,060
+minus natural log of [A]₀, equals negative k t.
+
+229
+00:17:26,130 --> 00:17:29,887
+So the integrated rate law for a first order reaction is:
+
+230
+00:17:29,907 --> 00:17:35,141
+natural log of A equals negative k t, plus natural log of [A]₀.
+
+231
+00:17:35,891 --> 00:17:40,226
+For a second order reaction, rate equals k times A squared.
+
+232
+00:17:40,296 --> 00:17:44,525
+Integrating gives the integrated rate law for a second order reaction:
+
+233
+00:17:44,545 --> 00:17:48,469
+one over A equals one over [A]₀, plus k t.
+
+234
+00:17:49,219 --> 00:17:53,048
+Note: you do not need to memorize the integration process.
+
+235
+00:17:53,118 --> 00:17:57,062
+It is shown here only to illustrate where the equations come from.
+
+236
+00:17:57,132 --> 00:18:01,031
+What you must know are the three integrated rate laws in the boxes.
+
+237
+00:18:02,081 --> 00:18:03,770
+Now, half-life.
+
+238
+00:18:03,840 --> 00:18:07,724
+The half-life is the time required for the concentration of a reactant
+
+239
+00:18:07,744 --> 00:18:10,802
+to decrease to half of its initial concentration.
+
+240
+00:18:10,872 --> 00:18:12,492
+Its symbol is t½.
+
+241
+00:18:13,242 --> 00:18:18,092
+In symbols: after one half-life, the concentration of A equals
+
+242
+00:18:18,112 --> 00:18:21,404
+one half of the initial concentration, [A]₀.
+
+243
+00:18:22,154 --> 00:18:25,906
+For example, if a reactant starts at 0.8 moles per litre,
+
+244
+00:18:25,926 --> 00:18:33,366
+then after one half-life it is 0.4, and after a second half-life it is 0.2.
+
+245
+00:18:33,436 --> 00:18:37,183
+How long each half-life takes depends on the order of the reaction,
+
+246
+00:18:37,203 --> 00:18:39,501
+as we will see in the summary table.
+
+247
+00:18:40,551 --> 00:18:46,112
+Table one point one summarises zero, first and second order reactions.
+
+248
+00:18:46,182 --> 00:18:47,999
+Let's go through it row by row.
+
+249
+00:18:48,749 --> 00:18:49,954
+Definitions.
+
+250
+00:18:50,024 --> 00:18:54,344
+A zero order reaction is one where the reaction rate remains constant,
+
+251
+00:18:54,364 --> 00:18:57,828
+and is not affected by the reactant's concentration.
+
+252
+00:18:57,898 --> 00:19:02,185
+In a first order reaction, the rate increases in direct proportion
+
+253
+00:19:02,205 --> 00:19:04,481
+to the reactant's concentration.
+
+254
+00:19:04,551 --> 00:19:08,239
+In a second order reaction, the rate is directly proportional
+
+255
+00:19:08,259 --> 00:19:11,408
+to the square of the reactant's concentration.
+
+256
+00:19:12,158 --> 00:19:16,297
+The rate laws for a single reactant are: rate equals k for zero
+
+257
+00:19:16,317 --> 00:19:20,086
+order, rate equals k times A for first order,
+
+258
+00:19:20,106 --> 00:19:23,896
+and rate equals k times A squared for second order.
+
+259
+00:19:24,646 --> 00:19:29,194
+On a graph of rate against concentration: zero order gives a horizontal
+
+260
+00:19:29,214 --> 00:19:32,155
+line, since the rate does not change.
+
+261
+00:19:32,225 --> 00:19:35,387
+First order gives a straight line through the origin.
+
+262
+00:19:35,457 --> 00:19:38,609
+Second order gives an upward curve, a parabola.
+
+263
+00:19:39,659 --> 00:19:43,326
+Continuing the table, the unit of the rate constant, k.
+
+264
+00:19:44,076 --> 00:19:48,180
+For zero order, k has the unit of concentration per time,
+
+265
+00:19:48,200 --> 00:19:54,127
+such as M time⁻¹, or mol L⁻¹ time⁻¹. For first order,
+
+266
+00:19:54,147 --> 00:19:59,765
+the unit is time⁻¹. For second order, it is M⁻¹ time⁻¹,
+
+267
+00:19:59,785 --> 00:20:02,138
+or L mol⁻¹ time⁻¹.
+
+268
+00:20:02,888 --> 00:20:08,782
+The integrated rate equations: [A]₀ minus A equals k t for zero order;
+
+269
+00:20:08,802 --> 00:20:13,064
+natural log of [A]₀ over A equals k t for first order;
+
+270
+00:20:13,084 --> 00:20:17,786
+and one over A equals one over [A]₀ plus k t for second order.
+
+271
+00:20:18,536 --> 00:20:20,565
+And the half-life formulas.
+
+272
+00:20:20,635 --> 00:20:24,625
+Zero order: t½ equals [A]₀ over two k.
+
+273
+00:20:24,695 --> 00:20:29,257
+First order: t½ equals natural log of two, over k.
+
+274
+00:20:29,327 --> 00:20:33,439
+Second order: t½ equals one over k times [A]₀.
+
+275
+00:20:34,189 --> 00:20:37,465
+Notice that only the first order half-life does not
+
+276
+00:20:37,485 --> 00:20:39,888
+depend on the initial concentration.
+
+277
+00:20:41,138 --> 00:20:43,377
+The last row of the table shows graphs of concentration
+
+278
+00:20:43,397 --> 00:20:47,214
+against time, with the half-lives marked.
+
+279
+00:20:47,964 --> 00:20:52,435
+For a zero order reaction, the graph is a straight line going down.
+
+280
+00:20:52,505 --> 00:20:55,314
+Each half-life is half as long as the one before,
+
+281
+00:20:55,334 --> 00:20:58,368
+so t two equals one half of t one.
+
+282
+00:20:58,438 --> 00:21:02,366
+For a first order reaction, the curve falls exponentially,
+
+283
+00:21:02,386 --> 00:21:07,313
+and every half-life is the same length: t one equals t two.
+
+284
+00:21:07,383 --> 00:21:11,122
+For a second order reaction, each half-life is twice as long
+
+285
+00:21:11,142 --> 00:21:14,895
+as the one before: t two equals two t one.
+
+286
+00:21:15,645 --> 00:21:20,505
+Here, t one is the first half-life, from the initial concentration down
+
+287
+00:21:20,525 --> 00:21:25,598
+to half of it, and t two is the second half-life, from one half down to
+
+288
+00:21:25,618 --> 00:21:28,516
+one quarter of the initial concentration.
+
+289
+00:21:29,566 --> 00:21:31,596
+Example one point seven.
+
+290
+00:21:31,666 --> 00:21:35,906
+In a laboratory experiment, the photodecomposition of ammonia on a
+
+291
+00:21:35,926 --> 00:21:40,374
+tungsten surface follows zero order kinetics, with a rate constant
+
+292
+00:21:40,394 --> 00:21:47,473
+of 3.0 × 10⁻⁴ mol L⁻¹ s⁻¹ at 500 kelvin.
+
+293
+00:21:47,543 --> 00:21:52,933
+The initial concentration of ammonia is 0.090 mol L⁻¹.
+
+294
+00:21:53,683 --> 00:21:58,715
+Calculate: a, the half-life of the reaction; b, the concentration of
+
+295
+00:21:58,735 --> 00:22:04,819
+ammonia after 120 seconds; and c, the time required for the concentration
+
+296
+00:22:04,839 --> 00:22:09,207
+of ammonia to fall to 0.010 mol L⁻¹.
+
+297
+00:22:09,957 --> 00:22:16,086
+First, list what we know: zero order, k equals 3.0 × 10⁻⁴,
+
+298
+00:22:16,106 --> 00:22:21,229
+and the initial concentration is 0.090.
+
+299
+00:22:21,299 --> 00:22:25,257
+Since it is zero order, we use the zero order half-life formula
+
+300
+00:22:25,277 --> 00:22:28,086
+and the zero order integrated rate law.
+
+301
+00:22:29,136 --> 00:22:32,820
+Part a: for a zero order reaction, the half-life equals
+
+302
+00:22:32,840 --> 00:22:35,668
+the initial concentration over two k.
+
+303
+00:22:35,738 --> 00:22:46,060
+That is 0.090 divided by two times 3.0 × 10⁻⁴, which equals 150 seconds.
+
+304
+00:22:46,810 --> 00:22:55,103
+Part b: use the zero order integrated rate law: [NH₃]₀ minus [NH₃] equals k t.
+
+305
+00:22:55,173 --> 00:23:00,818
+Rearranging, the concentration equals the initial concentration minus k t.
+
+306
+00:23:01,568 --> 00:23:13,327
+Substitute: 0.09 minus 3.0 × 10⁻⁴ times 120, which gives 0.054 mol L⁻¹.
+
+307
+00:23:14,077 --> 00:23:19,816
+Part c: put the final concentration, 0.010, into the same equation:
+
+308
+00:23:19,836 --> 00:23:29,655
+0.010 equals 0.090 minus 3.0 × 10⁻⁴ times t.
+
+309
+00:23:29,725 --> 00:23:39,730
+So t equals 0.080 divided by 3.0 × 10⁻⁴, which is about 267 seconds.
+
+310
+00:23:40,780 --> 00:23:42,633
+Example one point eight.
+
+311
+00:23:42,703 --> 00:23:45,938
+The thermal decomposition of hydrogen peroxide,
+
+312
+00:23:45,958 --> 00:23:52,662
+two H₂O₂ gives two H₂O plus O₂, follows first order kinetics.
+
+313
+00:23:52,732 --> 00:24:00,293
+At 298 kelvin, the rate constant is 1.2 × 10⁻³ s⁻¹.
+
+314
+00:24:01,043 --> 00:24:04,319
+Part a: determine the half-life of the reaction.
+
+315
+00:24:04,389 --> 00:24:07,891
+Part b: calculate the time needed for 95 percent of
+
+316
+00:24:07,911 --> 00:24:10,648
+the hydrogen peroxide to decompose.
+
+317
+00:24:11,398 --> 00:24:14,126
+Part a: for a first order reaction,
+
+318
+00:24:14,146 --> 00:24:17,726
+the half-life equals natural log of two over k.
+
+319
+00:24:17,796 --> 00:24:27,496
+That is 0.693 divided by 1.2 × 10⁻³, which is 577.5 seconds.
+
+320
+00:24:28,246 --> 00:24:32,962
+Part b: if 95 percent decomposes, the fraction remaining
+
+321
+00:24:32,982 --> 00:24:38,452
+is one minus 0.95, which is 0.05.
+
+322
+00:24:39,202 --> 00:24:43,655
+Use the first order integrated rate law: natural log of the initial
+
+323
+00:24:43,675 --> 00:24:47,428
+concentration over the concentration equals k t.
+
+324
+00:24:47,498 --> 00:24:52,125
+The ratio is one over 0.05, so natural log of one
+
+325
+00:24:52,145 --> 00:24:58,453
+over 0.05 equals 1.2 × 10⁻³ times t.
+
+326
+00:24:59,203 --> 00:25:05,931
+The natural log of twenty is 2.996, so t equals 2.996 divided
+
+327
+00:25:05,951 --> 00:25:12,797
+by 1.2 × 10⁻³, which is 2497 seconds.
+
+328
+00:25:13,847 --> 00:25:15,586
+Practice one point four.
+
+329
+00:25:15,656 --> 00:25:18,187
+These four questions combine the differential rate equation,
+
+330
+00:25:18,207 --> 00:25:22,502
+half-life and the integrated rate equations.
+
+331
+00:25:22,572 --> 00:25:25,111
+Pause the video and work through them.
+
+332
+00:25:28,661 --> 00:25:32,583
+Subtopic one point four: the Theory of Collisions.
+
+333
+00:25:32,653 --> 00:25:36,740
+Here, we explain why reactions happen at the molecular level,
+
+334
+00:25:36,760 --> 00:25:40,700
+and introduce activation energy and the transition state.
+
+335
+00:25:41,750 --> 00:25:44,531
+Collision theory is a theory to explain the rate of
+
+336
+00:25:44,551 --> 00:25:47,793
+chemical reaction, based on two ideas.
+
+337
+00:25:48,543 --> 00:25:52,499
+First, molecules must collide in order to react.
+
+338
+00:25:53,249 --> 00:25:57,672
+Second, the collision involved must be an effective collision.
+
+339
+00:25:58,422 --> 00:26:01,935
+Only effective collisions will produce a chemical reaction.
+
+340
+00:26:02,005 --> 00:26:05,628
+As you can see, particles collide all the time,
+
+341
+00:26:05,648 --> 00:26:08,893
+but not every collision leads to a reaction.
+
+342
+00:26:09,943 --> 00:26:12,760
+So, what is an effective collision?
+
+343
+00:26:12,830 --> 00:26:17,585
+An effective collision is a collision that leads to the formation of product.
+
+344
+00:26:18,335 --> 00:26:21,335
+There are two requirements for an effective collision.
+
+345
+00:26:22,085 --> 00:26:27,095
+First, the colliding molecules must possess a certain minimum kinetic energy,
+
+346
+00:26:27,115 --> 00:26:32,557
+called the activation energy, Eₐ, to initiate the chemical reaction.
+
+347
+00:26:33,307 --> 00:26:37,886
+Second, the molecules must collide in the right orientation.
+
+348
+00:26:38,936 --> 00:26:42,155
+Let's watch this in action, using a simple reaction:
+
+349
+00:26:42,175 --> 00:26:44,979
+A plus B C gives A B plus C.
+
+350
+00:26:45,729 --> 00:26:51,197
+In this first case, A hits the B end of the molecule, with enough energy.
+
+351
+00:26:51,267 --> 00:26:55,547
+The old bond breaks, a new bond forms, and the product is made.
+
+352
+00:26:55,617 --> 00:26:57,643
+This is an effective collision.
+
+353
+00:26:58,393 --> 00:27:01,259
+In the second case, A has enough energy,
+
+354
+00:27:01,279 --> 00:27:03,995
+but it hits the wrong end of the molecule.
+
+355
+00:27:04,065 --> 00:27:08,363
+The orientation is wrong, so the particles simply bounce apart.
+
+356
+00:27:08,433 --> 00:27:10,200
+No product is formed.
+
+357
+00:27:10,950 --> 00:27:16,120
+In the third case, the orientation is right, but A moves too slowly.
+
+358
+00:27:16,190 --> 00:27:19,725
+Its kinetic energy is less than the activation energy,
+
+359
+00:27:19,745 --> 00:27:23,705
+so again, the particles bounce apart without reacting.
+
+360
+00:27:24,455 --> 00:27:27,971
+So, a collision is effective only when both requirements are
+
+361
+00:27:27,991 --> 00:27:31,888
+met: enough energy, and the right orientation.
+
+362
+00:27:32,938 --> 00:27:35,340
+This brings us to activation energy.
+
+363
+00:27:35,410 --> 00:27:40,746
+Activation energy, Eₐ, is the minimum energy required to initiate the chemical
+
+364
+00:27:40,766 --> 00:27:46,128
+reaction, or the minimum energy required to convert reactants to products.
+
+365
+00:27:46,878 --> 00:27:49,063
+You can think of it as an energy barrier,
+
+366
+00:27:49,083 --> 00:27:52,656
+like a hill, between the reactants and the products.
+
+367
+00:27:52,726 --> 00:27:56,428
+Colliding molecules with energy equal to or greater than
+
+368
+00:27:56,448 --> 00:27:59,355
+Eₐ can get over the barrier and react.
+
+369
+00:27:59,425 --> 00:28:02,764
+Molecules with less energy than Eₐ cannot.
+
+370
+00:28:03,514 --> 00:28:07,258
+The size of this barrier is shown clearly on an energy profile
+
+371
+00:28:07,278 --> 00:28:09,931
+diagram, which we will look at next.
+
+372
+00:28:11,181 --> 00:28:13,075
+Transition state theory.
+
+373
+00:28:13,145 --> 00:28:16,195
+The transition state is the configuration of atoms of the
+
+374
+00:28:16,215 --> 00:28:19,278
+colliding species at the time of collision.
+
+375
+00:28:20,028 --> 00:28:24,880
+An activated complex is formed at the transition state, where the transition
+
+376
+00:28:24,900 --> 00:28:30,285
+state has the maximum potential energy, as shown in Figure one point two.
+
+377
+00:28:31,035 --> 00:28:32,490
+Look at the diagram.
+
+378
+00:28:32,560 --> 00:28:35,122
+The reactants start at one energy level.
+
+379
+00:28:35,192 --> 00:28:39,238
+To become products, they must climb to the top of the curve,
+
+380
+00:28:39,258 --> 00:28:43,943
+which is the transition state, where the activated complex forms.
+
+381
+00:28:44,013 --> 00:28:47,658
+The height from the reactants to the top is the activation energy,
+
+382
+00:28:47,678 --> 00:28:51,917
+Eₐ. The difference between the energy of the reactants and the products
+
+383
+00:28:51,937 --> 00:28:55,090
+is the enthalpy change, delta H.
+
+384
+00:28:56,140 --> 00:29:00,630
+An energy profile diagram illustrates the energy levels of the reactants
+
+385
+00:29:00,650 --> 00:29:05,551
+and products, as well as the energy barrier that reactant particles must
+
+386
+00:29:05,571 --> 00:29:08,340
+overcome for the reaction to take place.
+
+387
+00:29:09,090 --> 00:29:13,759
+Table one point two compares exothermic and endothermic reactions.
+
+388
+00:29:13,829 --> 00:29:16,888
+In an exothermic reaction, the products are lower
+
+389
+00:29:16,908 --> 00:29:19,062
+in energy than the reactants.
+
+390
+00:29:19,132 --> 00:29:23,214
+The forward activation energy goes from the reactants up to the transition
+
+391
+00:29:23,234 --> 00:29:27,562
+state, and the reverse activation energy goes from the products up to the
+
+392
+00:29:27,582 --> 00:29:30,665
+transition state, which is a bigger climb.
+
+393
+00:29:31,415 --> 00:29:34,473
+In an endothermic reaction, the products are higher
+
+394
+00:29:34,493 --> 00:29:36,635
+in energy than the reactants.
+
+395
+00:29:36,705 --> 00:29:40,325
+Now the forward activation energy is the bigger climb,
+
+396
+00:29:40,345 --> 00:29:43,566
+and the reverse activation energy is smaller.
+
+397
+00:29:44,616 --> 00:29:48,677
+In an exothermic reaction, energy as heat is released,
+
+398
+00:29:48,697 --> 00:29:51,970
+and the reactants have higher energy than the products.
+
+399
+00:29:52,720 --> 00:29:56,869
+In an endothermic reaction, heat is absorbed from the surroundings,
+
+400
+00:29:56,889 --> 00:30:00,272
+and the products have higher energy than the reactants.
+
+401
+00:30:01,022 --> 00:30:06,040
+For the exothermic reaction, the forward reaction is A plus B gives C plus D
+
+402
+00:30:06,060 --> 00:30:11,649
+plus heat, and the reverse reaction is C plus D plus heat gives A plus B.
+
+403
+00:30:11,719 --> 00:30:15,519
+So the reverse activation energy equals the forward activation
+
+404
+00:30:15,539 --> 00:30:18,594
+energy plus the magnitude of delta H.
+
+405
+00:30:19,344 --> 00:30:24,150
+For the endothermic reaction, the forward reaction is A plus B plus heat gives
+
+406
+00:30:24,170 --> 00:30:29,277
+C plus D, and the reverse is C plus D gives A plus B plus heat.
+
+407
+00:30:29,347 --> 00:30:32,989
+Here, the reverse activation energy equals the forward
+
+408
+00:30:33,009 --> 00:30:36,148
+activation energy minus delta H.
+
+409
+00:30:37,198 --> 00:30:39,144
+Example one point nine.
+
+410
+00:30:39,214 --> 00:30:43,830
+For the reaction, A plus B gives C plus D, the enthalpy change for
+
+411
+00:30:43,850 --> 00:30:48,059
+the forward reaction is positive 25 kilojoules per mole,
+
+412
+00:30:48,079 --> 00:30:52,333
+and its activation energy is 95 kilojoules per mole.
+
+413
+00:30:53,083 --> 00:30:57,151
+Part a: draw the reaction energy profile for this reaction.
+
+414
+00:30:57,221 --> 00:31:01,530
+Part b: determine the activation energy for the reverse reaction.
+
+415
+00:31:02,280 --> 00:31:05,740
+The key clue: delta H is positive, so the products are
+
+416
+00:31:05,760 --> 00:31:08,279
+higher in energy than the reactants.
+
+417
+00:31:08,349 --> 00:31:10,719
+This is an endothermic reaction.
+
+418
+00:31:11,769 --> 00:31:17,087
+Part a: draw the reactants low, and the products 25 kilojoules higher.
+
+419
+00:31:17,157 --> 00:31:21,411
+The forward activation energy, 95 kilojoules per mole,
+
+420
+00:31:21,431 --> 00:31:24,824
+is measured from the reactants up to the transition state.
+
+421
+00:31:25,574 --> 00:31:30,790
+Part b: for an endothermic reaction, the reverse activation energy equals
+
+422
+00:31:30,810 --> 00:31:34,639
+the forward activation energy minus delta H.
+
+423
+00:31:35,389 --> 00:31:39,585
+So, the reverse activation energy equals 95 minus
+
+424
+00:31:39,605 --> 00:31:43,100
+25, which is 70 kilojoules per mole.
+
+425
+00:31:43,170 --> 00:31:47,910
+On the diagram, it is the height from the products up to the transition state.
+
+426
+00:31:48,960 --> 00:31:50,892
+Practice one point five.
+
+427
+00:31:50,962 --> 00:31:53,966
+Use what you have learned about energy profile diagrams
+
+428
+00:31:53,986 --> 00:31:56,167
+to answer these three questions.
+
+429
+00:31:56,237 --> 00:31:58,372
+Pause the video and try them.
+
+430
+00:32:01,922 --> 00:32:03,179
+To summarise.
+
+431
+00:32:03,249 --> 00:32:08,295
+In one point one, reaction rate is the change in concentration over time.
+
+432
+00:32:08,365 --> 00:32:12,846
+Reactants take a negative sign, and products a positive sign.
+
+433
+00:32:13,596 --> 00:32:17,772
+In one point two, the differential rate equation divides each rate
+
+434
+00:32:17,792 --> 00:32:20,930
+of change by its stoichiometric coefficient.
+
+435
+00:32:21,680 --> 00:32:27,866
+In one point three, the rate law is rate equals k, A to the m, B to the n.
+
+436
+00:32:27,936 --> 00:32:31,652
+The orders are found by experiment, and each order has its own
+
+437
+00:32:31,672 --> 00:32:34,940
+integrated rate law and half-life formula.
+
+438
+00:32:35,690 --> 00:32:38,981
+And in one point four, only effective collisions,
+
+439
+00:32:39,001 --> 00:32:43,668
+with enough energy and the right orientation, produce a reaction.
+
+440
+00:32:43,738 --> 00:32:47,179
+The energy profile diagram links the forward and reverse
+
+441
+00:32:47,199 --> 00:32:50,016
+activation energies through delta H.
+
+442
+00:32:51,066 --> 00:32:54,872
+That's the end of subtopics one point one to one point four.
+
+443
+00:32:54,942 --> 00:32:58,472
+Remember to attempt all the practice questions in your module.
+
+444
+00:32:58,542 --> 00:33:00,008
+Thank you for watching!
+
